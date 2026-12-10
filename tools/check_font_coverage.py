@@ -17,12 +17,18 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-WS7 = r"C:\Users\李自远\Documents\deepseekharness\ws7"
+FONT_SOURCE_DIR = os.environ.get("FONT_SOURCE_DIR")
+if not FONT_SOURCE_DIR:
+    raise SystemExit(
+        "请设置 FONT_SOURCE_DIR 环境变量，指向字体源目录"
+        "（包含 hyperos_fonts/FontDump 的那一层）"
+    )
+FONT_SOURCE_DIR = os.path.abspath(FONT_SOURCE_DIR)
 FONTS = [
     ("LXGW WenKai Screen", "霞鹜文楷",
-     os.path.join(WS7, r"hyperos_fonts\FontDump\system-fonts\MiSansVF_Overlay.ttf"), None),
+     os.path.join(FONT_SOURCE_DIR, r"hyperos_fonts\FontDump\system-fonts\MiSansVF_Overlay.ttf"), None),
     ("Noto Serif SC", "思源宋体",
-     os.path.join(WS7, r"hyperos_fonts\FontDump\system-fonts\NotoSerifCJK-Regular.ttc"), 2),
+     os.path.join(FONT_SOURCE_DIR, r"hyperos_fonts\FontDump\system-fonts\NotoSerifCJK-Regular.ttc"), 2),
 ]
 
 

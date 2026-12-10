@@ -39,7 +39,13 @@ from fontTools.ttLib import TTCollection, TTFont  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.abspath(os.path.join(HERE, ".."))
 OUT = os.path.join(WEB, "public", "fonts")
-WS7 = r"C:\Users\李自远\Documents\deepseekharness\ws7"
+FONT_SOURCE_DIR = os.environ.get("FONT_SOURCE_DIR")
+if not FONT_SOURCE_DIR:
+    raise SystemExit(
+        "请设置 FONT_SOURCE_DIR 环境变量，指向字体源目录"
+        "（包含 hyperos_fonts/FontDump 的那一层）"
+    )
+FONT_SOURCE_DIR = os.path.abspath(FONT_SOURCE_DIR)
 
 SITE_CHUNK = 400      # 站点用到的字，每片多少个（按频次从高到低）
 REST_CHUNK = 300      # 其余字符，每片多少个（按码点顺序）
@@ -48,14 +54,14 @@ JOBS = [
     {
         "name": "wenkai",
         "family": "LXGW WenKai Screen",
-        "src": os.path.join(WS7, r"hyperos_fonts\FontDump\system-fonts\MiSansVF_Overlay.ttf"),
+        "src": os.path.join(FONT_SOURCE_DIR, r"hyperos_fonts\FontDump\system-fonts\MiSansVF_Overlay.ttf"),
         "face": None,
         "weight": "400",
     },
     {
         "name": "noto-serif",
         "family": "Noto Serif SC",
-        "src": os.path.join(WS7, r"hyperos_fonts\FontDump\system-fonts\NotoSerifCJK-Regular.ttc"),
+        "src": os.path.join(FONT_SOURCE_DIR, r"hyperos_fonts\FontDump\system-fonts\NotoSerifCJK-Regular.ttc"),
         "face": 2,
         "weight": "400",
     },

@@ -125,4 +125,19 @@ export default defineConfig({
       ],
     }),
   ],
+  // Astro 7 / Vite 8：内容集合的 glob 依赖 picomatch（CJS）。
+  // 不在 astro 环境里预打包时，模块 runner 会把 CJS 当 ESM 求值，
+  // 报 `require is not defined`，`astro sync` / `astro build` 直接失败。
+  vite: {
+    optimizeDeps: {
+      include: ['picomatch'],
+    },
+    environments: {
+      astro: {
+        optimizeDeps: {
+          include: ['picomatch'],
+        },
+      },
+    },
+  },
 });

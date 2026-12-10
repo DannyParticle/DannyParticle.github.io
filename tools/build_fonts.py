@@ -26,7 +26,13 @@ from fontTools.ttLib import TTCollection, TTFont  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.abspath(os.path.join(HERE, ".."))
-WS7 = r"C:\Users\李自远\Documents\deepseekharness\ws7"
+FONT_SOURCE_DIR = os.environ.get("FONT_SOURCE_DIR")
+if not FONT_SOURCE_DIR:
+    raise SystemExit(
+        "请设置 FONT_SOURCE_DIR 环境变量，指向字体源目录"
+        "（包含 hyperos_fonts/FontDump 的那一层）"
+    )
+FONT_SOURCE_DIR = os.path.abspath(FONT_SOURCE_DIR)
 HARMONY = os.path.join(os.environ["TEMP"], "fontdl", "harmony", "HarmonyOS Sans", "HarmonyOS_Sans_SC")
 
 OUT = os.path.join(WEB, "public", "fonts")
@@ -34,11 +40,11 @@ KEEP = os.path.abspath(os.path.join(WEB, "..", "fonts"))     # 工作区留档
 
 # name, 源文件, 输出文件名, 是否转 woff2, TTC 里的面序号, 许可
 FONTS = [
-    ("wenkai-screen", os.path.join(WS7, r"hyperos_fonts\FontDump\system-fonts\MiSansVF_Overlay.ttf"),
+    ("wenkai-screen", os.path.join(FONT_SOURCE_DIR, r"hyperos_fonts\FontDump\system-fonts\MiSansVF_Overlay.ttf"),
      "LXGWWenKaiScreen.ttf", True, None, "SIL OFL 1.1"),
-    ("noto-serif-sc", os.path.join(WS7, r"hyperos_fonts\FontDump\system-fonts\NotoSerifCJK-Regular.ttc"),
+    ("noto-serif-sc", os.path.join(FONT_SOURCE_DIR, r"hyperos_fonts\FontDump\system-fonts\NotoSerifCJK-Regular.ttc"),
      "NotoSerifSC-Regular.otf", True, 2, "SIL OFL 1.1"),
-    ("misans", os.path.join(WS7, r"hyperos_fonts\FontDump\product-fonts\MiSansVF.ttf"),
+    ("misans", os.path.join(FONT_SOURCE_DIR, r"hyperos_fonts\FontDump\product-fonts\MiSansVF.ttf"),
      "MiSansVF.ttf", False, None, "Xiaomi MiSans License"),
     ("harmonyos-sc", os.path.join(HARMONY, "HarmonyOS_Sans_SC_Regular.ttf"),
      "HarmonyOS_Sans_SC_Regular.ttf", False, None, "HarmonyOS Sans Fonts License"),
