@@ -1,7 +1,7 @@
 ---
 title: "王维诗里的MBTI"
 ---
-<table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/8b05e9d3328e510c4cdff905b82e7801.webp" alt="8b05e9d3328e510c4cdff905b82e7801.jpg" loading="lazy"></td></tr><tr><th>粉丝数</th><td>（截至2026年11月19日）<br>bilibili：82.7万<br>抖音：36.1万<br>小红书：42.75万<br>LOFTER：2.3万<br>微博：1.4万<br>YouTube：1.9万（youtube数据截至2026年11月19日,因不可抗力因素后续可能暂停更新）</td></tr><tr><th>运营者</th><td>王元元、维基（均为化名）</td></tr><tr><th>所在地</th><td>浙江金华</td></tr><tr><th>宣传语</th><td>这可不是一般的MBTI，这是王维诗里的MBTI</td></tr><tr><th>首个视频</th><td>2022年12月31日</td></tr><tr><th>链接</th><td><a href="https://space.bilibili.com/3493079208168355/?spm_id_from=333.999.0.0">bilibili主页</a>；<a href="https://shop323497739.taobao.com/shop/view_shop.htm?spm=a1z0k.7386009.1997989141.3.545e37de5STvim&shop_id=323497739">淘宝店</a>；<a href="https://space.bilibili.com/3546747462748680/dynamic?spm_id_from=333.999.rich-text.at.click">工作室bilibili主页</a></td></tr></table>
+<table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/8b05e9d3328e510c4cdff905b82e7801.webp" alt="8b05e9d3328e510c4cdff905b82e7801.jpg" loading="lazy"></td></tr><tr><th>粉丝数</th><td>（截至2026年12月30日）<br>bilibili：82.9万<br>抖音：36.4万<br>小红书：43.3万<br>LOFTER：2.3万<br>微博：1.4万<br>YouTube：1.91万（2026年12月30日,数据缓慢更新）</td></tr><tr><th>运营者</th><td>王元元、维基（均为化名）</td></tr><tr><th>所在地</th><td>浙江金华</td></tr><tr><th>宣传语</th><td>这可不是一般的MBTI，这是王维诗里的MBTI</td></tr><tr><th>首个视频</th><td>2022年12月31日</td></tr><tr><th>链接</th><td><a href="https://space.bilibili.com/3493079208168355/?spm_id_from=333.999.0.0">bilibili主页</a>；<a href="https://shop323497739.taobao.com/shop/view_shop.htm?spm=a1z0k.7386009.1997989141.3.545e37de5STvim&shop_id=323497739">淘宝店</a>；<a href="https://space.bilibili.com/3546747462748680/dynamic?spm_id_from=333.999.rich-text.at.click">工作室bilibili主页</a></td></tr></table>
 
 王维诗里的MBTI是bilibili（主要）、抖音、小红书、LOFTER、微博、YouTube等平台的一个以MBTI（Myers–Briggs Type Indicator，迈尔斯-布里格斯性格分类法）为主题，以[16personalities](https://www.16personalities.com/ch)网站上的16型人格形象为主角进行创作的频道，由[王元元](/wiki/people/wangyuanyuan/)、[维基](/wiki/people/viki/)（均为化名）运营，频道名称化用梗“王维诗里的xxxx”。工作邮箱：wangweishilidembti@qq.com。
 
@@ -275,7 +275,7 @@ title: "王维诗里的MBTI"
 
 </details>
 
-**2026 年**（20 个）
+**2026 年**（22 个）
 
 | 发布 | 视频标题 | 所属系列 | 备注 |
 |---|---|---|---|
@@ -299,6 +299,8 @@ title: "王维诗里的MBTI"
 | 2026年8月31日 | [16人格开学第一天!](https://www.bilibili.com/video/BV1XNtb6zEPF/) | 人格观察室 | 开学啦哎嘿嘿！ |
 | 2026年9月19日 | [怕虫慎入！16人格遇到蟑螂的表现啊啊啊↗↘↗↘](https://www.bilibili.com/video/BV1Tteb6jEHZ/) | 人格观察室 | 蟑螂啊啊啊啊啊！ | 
 | 2026年10月2日 | [16人格测八维的表现（哦对的对的噢不对不对...](https://www.bilibili.com/video/BV1Pgam69E4F/) | 人格观察室 | 这期是半年前囤的稿，由于排期原因之前一直没发，现在重置了一下并发之 |
+| 2026年12月4日 | [16人格打游戏的表现](https://www.bilibili.com/video/BV1P2k1zoEux/) | 人格观察室 |   |
+| 2026年12月25日 | [16人格考公考编的表现（希望大家都能如愿上岸！](https://www.bilibili.com/video/BV12jSYz5Eex/) | 人格观察室 | 希望大家都能如愿上岸！ |
 
 
 <div class="video-group"><a href="/wiki/works/buqi/">不器</a></div>
