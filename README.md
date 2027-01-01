@@ -162,6 +162,26 @@ Token 只存在浏览器 `localStorage`（键名 `dsh_wiki_token`），不会上
 瞬时生效、也不用维护两份。转换会跳过 <script> / <style> / <code> / <pre>，
 并记录原文，切回简体可完整还原。
 
+## SEO
+
+让站外搜得到，主要做了三件事：
+
+- **每页独立 description**：29 个资料站页面原来都继承站点级那同一句描述，
+  等于在搜索结果里 29 个条目挂着同一段摘要。现在每页一句自己的：
+  角色页用信息框的「简介 / 原名 / 花名」，其余页取正文首句，个别页手工写。
+  生成脚本 	ools/gen_descriptions.py；编辑器的「页面设置」里也有一个描述输入框
+  （改它不会丢，pplyFrontmatter 会保留 title/tags 之外的字段）。
+- **JSON-LD 结构化数据**：src/components/Head.astro 覆盖了 Starlight 的 Head，
+  注入 WebPage（资料站） / BlogPosting（博客） / WebSite（首页）。
+- **sitemap 与 robots**：
+obots.txt 里写了 Sitemap:；自己的 @astrojs/sitemap
+  过滤掉了 /admin/（它被 robots 禁止且带 noindex，不该出现在 sitemap 里）。
+
+**IndexNow**：public/99c2df…txt 是 key 文件（文件名=key），
+python tools/indexnow.py 会读取 sitemap 把全部 URL 提交给 Bing / Yandex。
+提交成功是 HTTP 202。要让 Google 收录，还是得去 Search Console 手工提交一次
+sitemap（代码这边控制不了）。
+
 ## 如何更新资料站内容
 
 ### 视频列表怎么维护
