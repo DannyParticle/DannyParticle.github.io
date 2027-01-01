@@ -6,6 +6,7 @@ tags:
   - "N人"
   - "F人"
   - "P人"
+description: "修勾勾（ENFP），王维诗里的MBTI 角色档案。热情，有创造力爱社交的自由自在的人，总能找到理由微笑；原名：竞选者；花名：快乐小狗、修狗、小狗狗。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023836.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>热情，有创造力爱社交的自由自在的人，总能找到理由微笑。</td></tr><tr><th>配音</th><td>男：凹林；女：柳知萧</td></tr><tr><th>原名</th><td>竞选者</td></tr><tr><th>花名</th><td>快乐小狗、修狗、小狗狗</td></tr></table>
 

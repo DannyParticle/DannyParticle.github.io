@@ -6,6 +6,7 @@ tags:
   - "S人"
   - "F人"
   - "P人"
+description: "柳怜（ISFP），王维诗里的MBTI 角色档案。灵活有魅力的艺术家，时刻准备着探索和体验新鲜事物；原名：探险家；花名：小画家、榴莲头。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023902.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>灵活有魅力的艺术家，时刻准备着探索和体验新鲜事物。</td></tr><tr><th>配音</th><td>男：适燃；女：冷静</td></tr><tr><th>原名</th><td>探险家</td></tr><tr><th>花名</th><td>小画家、榴莲头</td></tr></table>
 

@@ -2,6 +2,7 @@
 title: "王维诗里的MBTI Wiki"
 tags:
   - "索引"
+description: "关于王维诗里的MBTI 资料站：站点说明、最近更改与资料来源。"
 ---
 ## 欢迎来到王维诗里的MBTI Wiki
 

@@ -7,6 +7,7 @@ tags:
   - "N人"
   - "T人"
   - "J人"
+description: "骨哥说，MBTI 博主与 MBTI 认证施测师，王维诗里的MBTI 合作夥伴之一。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250908-001730.webp" alt="QQ20250908-001730.png" loading="lazy"></td></tr><tr><th>性别</th><td>男</td></tr><tr><th>籍贯</th><td>广东汕头</td></tr><tr><th>人格类型</th><td>INTJ</td></tr></table>
 

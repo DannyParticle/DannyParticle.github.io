@@ -6,6 +6,7 @@ tags:
   - "T人"
   - "J人"
   - "紫人组"
+description: "吕强人（ENTJ），王维诗里的MBTI 角色档案。大胆，富有想象力且意志强大的领导者，总能找到或创造解决方法；原名：指挥官；花名：霸总、大姐头、女强人。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023809.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>大胆，富有想象力且意志强大的领导者，总能找到或创造解决方法。</td></tr><tr><th>配音</th><td>男：适燃；女：云中鹿饮溪</td></tr><tr><th>原名</th><td>指挥官</td></tr><tr><th>花名</th><td>霸总、大姐头、女强人</td></tr></table>
 

@@ -6,6 +6,7 @@ tags:
   - "T人"
   - "J人"
   - "紫人组"
+description: "胡紫（INTJ），王维诗里的MBTI 角色档案。富有想象力和战略性的思想家，一切皆在计划之中；原名：建筑师；花名：禁欲老头、紫老头、紫薯、胡子。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023429.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>富有想象力和战略性的思想家，一切皆在计划之中。</td></tr><tr><th>配音</th><td>男：黑狗；女：冥河</td></tr><tr><th>原名</th><td>建筑师</td></tr><tr><th>花名</th><td>禁欲老头、紫老头、紫薯、胡子</td></tr></table>
 

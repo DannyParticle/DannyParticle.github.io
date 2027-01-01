@@ -4,6 +4,7 @@ tags:
   - "紫人组"
   - "E人"
   - "博主"
+description: "维基（Vicky），王维诗里的MBTI 频道运营者之一。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ截图20240228034930.webp" alt="QQ截图20240228034930.png" loading="lazy"></td></tr><tr><th>性别</th><td>女</td></tr><tr><th>籍贯</th><td>浙江宁波</td></tr><tr><th>人格类型</th><td>ENTJ</td></tr></table>
 

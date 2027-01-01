@@ -6,6 +6,7 @@ tags:
   - "N人"
   - "F人"
   - "P人"
+description: "萧福叠（INFP），王维诗里的MBTI 角色档案。诗意，善良的利他主义者，总是热情地为正当理由提供帮助；原名：调停者；花名：小蝴蝶、恁蝶、流泪猫猫头。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023148.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>诗意，善良的利他主义者，总是热情地为正当理由提供帮助。</td></tr><tr><th>配音</th><td>男：恶霸；女：云中鹿饮溪</td></tr><tr><th>原名</th><td>调停者</td></tr><tr><th>花名</th><td>小蝴蝶、恁蝶、流泪猫猫头</td></tr></table>
 

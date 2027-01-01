@@ -226,7 +226,9 @@ body {
 /* ---- 栏目卡片 ---- */
 .cols {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  /* 卡片数量会变（资料站 / 狼与香辛料 / 各分类…），固定 4 列时多加一张就会
+     单独占一行。改成自适应：宽屏自动排满一行，窄屏按 2 列回退。 */
+  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
   gap: 1rem;
 }
 

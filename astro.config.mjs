@@ -1,10 +1,17 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://dannyparticle.github.io',
   integrations: [
+    // 自己挂 sitemap：Starlight 只在没检测到 @astrojs/sitemap 时才自动加一个，
+    // 自己加了才能带 filter —— 把 /admin/ 排除掉（它已被 robots.txt 禁止，
+    // 也带了 noindex，放进 sitemap 只会让站长工具报「已屏蔽」之类的告警）。
+    sitemap({
+      filter: (page) => !page.includes('/admin/'),
+    }),
     starlight({
       title: '蓝天白云的小站',
       description:
@@ -32,6 +39,8 @@ export default defineConfig({
         Footer: './src/components/Footer.astro',
         // 覆盖主题选择器 = 顺手在顶栏右侧挂上字体/繁简切换
         ThemeSelect: './src/components/overrides/ThemeSelect.astro',
+        // 覆盖 Head = 注入 JSON-LD 结构化数据（SEO）
+        Head: './src/components/Head.astro',
       },
       // 资料站每页底部给一个「在 GitHub 上编辑」的入口（编辑器挂了还能兜底）
       editLink: {
@@ -70,6 +79,13 @@ export default defineConfig({
           items: [
             { label: '首页', translations: { en: 'Home' }, link: '/' },
             { label: '全部文章', translations: { en: 'All posts' }, link: '/blog/' },
+          ],
+        },
+        {
+          label: '狼与香辛料',
+          items: [
+            { label: '阅读站', link: 'https://dannyparticle.github.io/spice-and-wolf/' },
+            { label: '下载', link: 'https://dannyparticle.github.io/spice-and-wolf/download/' },
           ],
         },
         {

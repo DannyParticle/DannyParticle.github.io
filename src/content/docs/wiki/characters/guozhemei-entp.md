@@ -6,6 +6,7 @@ tags:
   - "N人"
   - "T人"
   - "P人"
+description: "郭哲梅（ENTP），王维诗里的MBTI 角色档案。聪明好奇的思想者，不会放弃任何智力上的挑战；原名：辩论家；花名：骨折眉毛、亚口口盒子（亚马逊盒子）、老眉。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023929.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>聪明好奇的思想者，不会放弃任何智力上的挑战。</td></tr><tr><th>配音</th><td>男：恶霸；女：啵奇</td></tr><tr><th>原名</th><td>辩论家</td></tr><tr><th>花名</th><td>骨折眉毛、亚口口盒子（亚马逊盒子）、老眉</td></tr></table>
 

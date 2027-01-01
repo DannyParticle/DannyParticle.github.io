@@ -6,6 +6,7 @@ tags:
   - "T人"
   - "P人"
   - "黄人组"
+description: "祖安（ISTP），王维诗里的MBTI 角色档案。大胆而实际的实验家，擅长使用任何形式的工具；原名：鉴赏家；花名：钻头哥。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023236.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>大胆而实际的实验家，擅长使用任何形式的工具。</td></tr><tr><th>配音</th><td>男：适燃；女：冥河；心脏配音与角色配音一致</td></tr><tr><th>原名</th><td>鉴赏家</td></tr><tr><th>花名</th><td>钻头哥</td></tr></table>
 

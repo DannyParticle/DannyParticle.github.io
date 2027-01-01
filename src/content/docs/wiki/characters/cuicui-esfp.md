@@ -6,6 +6,7 @@ tags:
   - "F人"
   - "P人"
   - "黄人组"
+description: "崔崔（ESFP），王维诗里的MBTI 角色档案。自发的，精力充沛而热情的表演者-生活在他们周围永不无聊；原名：表演者；花名：搞笑女、沙锤、锤锤。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023642.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>自发的，精力充沛而热情的表演者-生活在他们周围永不无聊。</td></tr><tr><th>配音</th><td>男：凹林；女：柳知萧</td></tr><tr><th>原名</th><td>表演者</td></tr><tr><th>花名</th><td>搞笑女、沙锤、锤锤</td></tr></table>
 

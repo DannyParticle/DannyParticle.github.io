@@ -6,6 +6,7 @@ tags:
   - "S人"
   - "T人"
   - "P人"
+description: "莫竞（ESTP），王维诗里的MBTI 角色档案。聪明，精力充沛善于感知的人们，真心享受生活在边缘；原名：企业家；花名：墨镜、盲人。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023506.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>聪明，精力充沛善于感知的人们，真心享受生活在边缘。</td></tr><tr><th>配音</th><td>男：凹林；女：柳知萧</td></tr><tr><th>原名</th><td>企业家</td></tr><tr><th>花名</th><td>墨镜、盲人</td></tr></table>
 

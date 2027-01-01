@@ -6,6 +6,7 @@ tags:
   - "T人"
   - "J人"
   - "蓝人组"
+description: "池梓（ESTJ），王维诗里的MBTI 角色档案。出色的管理者，在管理事情或人的方面无与伦比；原名：总经理；花名：鲨鱼、尺子、教导主任。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023315.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>出色的管理者，在管理事情或人的方面无与伦比。</td></tr><tr><th>配音</th><td>男：黑狗；女：柳知萧</td></tr><tr><th>原名</th><td>总经理</td></tr><tr><th>花名</th><td>鲨鱼、尺子、教导主任</td></tr></table>
 

@@ -6,6 +6,7 @@ tags:
   - "S人"
   - "T人"
   - "J人"
+description: "郝瑟（ISTJ），王维诗里的MBTI 角色档案。实际且注重事实的个人，可靠性不容怀疑；原名：物流师；花名：机器人、蓝老头。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023541.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>实际且注重事实的个人，可靠性不容怀疑。</td></tr><tr><th>配音</th><td>无/承锦（男，偶尔出场）</td></tr><tr><th>原名</th><td>物流师</td></tr><tr><th>花名</th><td>机器人、蓝老头</td></tr></table>
 

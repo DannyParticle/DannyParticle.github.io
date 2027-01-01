@@ -1,0 +1,37 @@
+---
+// 这是 Starlight 的 Head 组件覆盖：在默认 head 之外注入 JSON-LD 结构化数据（SEO）
+import Default from '@astrojs/starlight/components/Head.astro';
+
+const route = Astro.locals.starlightRoute;
+const site = Astro.site ?? new URL('https://dannyparticle.github.io');
+const path = Astro.url.pathname;
+const title = route.entry?.data?.title ?? route.siteTitle;
+const description = route.entry?.data?.description ?? '';
+const isBlog = path.startsWith('/blog/');
+const isHome = path === '/';
+
+const base: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': isBlog ? 'BlogPosting' : 'WebPage',
+  name: title,
+  url: new URL(path, site).href,
+  inLanguage: 'zh-CN',
+  isPartOf: { '@type': 'WebSite', name: '蓝天白云的小站', url: site.href },
+};
+if (description) base.description = description;
+
+// 首页再加一个 WebSite 节点，告诉搜索引擎站点的名字
+const nodes: Record<string, unknown>[] = [base];
+if (isHome) {
+  nodes.unshift({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: '蓝天白云的小站',
+    url: site.href,
+    inLanguage: 'zh-CN',
+  });
+}
+---
+
+<Default />
+{ nodes.map((n) => <script type="application/ld+json" set:html={JSON.stringify(n)} />) }

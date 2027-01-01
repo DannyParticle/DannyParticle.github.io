@@ -6,6 +6,7 @@ tags:
   - "F人"
   - "J人"
   - "蓝人组"
+description: "单歌（ESFJ），王维诗里的MBTI 角色档案。极其有同情心，爱交往、受欢迎的人们，总是热心提供帮助。（原文有误，已修正）；原名：执政官；花名：男妈妈、伞哥。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023736.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>极其有同情心，爱交往、受欢迎的人们，总是热心提供帮助。（原文有误，已修正）</td></tr><tr><th>配音</th><td>男：凹林；女：云中鹿饮溪</td></tr><tr><th>原名</th><td>执政官</td></tr><tr><th>花名</th><td>男妈妈、伞哥</td></tr></table>
 

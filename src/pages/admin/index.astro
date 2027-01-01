@@ -232,6 +232,7 @@ layout: false
       <h2>页面设置</h2>
       <div class="field"><label>标题</label><input type="text" id="fmTitle" placeholder="页面标题"></div>
       <div class="field"><label>标签</label><input type="text" id="fmTags" placeholder="用逗号分隔，例如：蓝人组, I人"></div>
+      <div class="field"><label>描述</label><input type="text" id="fmDesc" placeholder="搜索结果里显示的一句话简介（SEO）"></div>
       <div class="field"><label>路径</label><input type="text" id="fmPath" readonly></div>
       <p class="note">改标题或标签会直接改写正文顶部的 frontmatter。</p>
       <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
@@ -322,7 +323,7 @@ layout: false
     pathLabel: $('pathLabel'), summary: $('summary'), counter: $('counter'),
     dirty: $('dirtyState'), save: $('save'), revert: $('revert'), remove: $('remove'),
     revList: $('revList'), historyPanel: $('historyPanel'), settingsPanel: $('settingsPanel'),
-    fmTitle: $('fmTitle'), fmTags: $('fmTags'), fmPath: $('fmPath'),
+    fmTitle: $('fmTitle'), fmTags: $('fmTags'), fmDesc: $('fmDesc'), fmPath: $('fmPath'),
   };
 
   let token = sessionStorage.getItem(TOKEN_KEY) || localStorage.getItem(TOKEN_KEY) || '';
@@ -490,15 +491,37 @@ layout: false
     const tags = tagsRaw.split('\n')
       .map((s) => s.replace(/^\s*-\s*/, '').replace(/^"|"$/g, '').trim())
       .filter(Boolean).join(', ');
-    return { title, tags };
+    const dm = /^description:\s*"?(.*?)"?\s*$/m.exec(m[1]);
+    const description = dm ? dm[1].replace(/\\"/g, '"') : '';
+    return { title, tags, description };
   }
-  function applyFrontmatter(title, tags) {
+  function applyFrontmatter(title, tags, desc) {
     const text = el.md.value;
     const m = /^---\n([\s\S]*?)\n---\n?/.exec(text);
     const body = m ? text.slice(m[0].length) : text;
+    const oldFm = m ? m[1] : '';
+
+    // 保留 title / tags 之外的字段（description 等）——
+    // 以前这里会把整个 frontmatter 重写，其它字段会被直接冲掉
+    const others = [];
+    let inTags = false;
+    for (const line of oldFm.split('\n')) {
+      if (/^tags:\s*$/.test(line)) { inTags = true; continue; }
+      if (inTags) {
+        if (/^\s*-\s/.test(line) || /^\s*$/.test(line)) continue;
+        inTags = false;
+      }
+      if (/^title:\s*/.test(line)) continue;
+      if (/^description:\s*/.test(line)) continue;
+      if (!line.trim()) continue;
+      others.push(line);
+    }
+
     const list = tags.split(',').map((s) => s.trim()).filter(Boolean);
     let fm = `---\ntitle: ${JSON.stringify(title || '未命名')}\n`;
     if (list.length) fm += 'tags:\n' + list.map((t) => `  - ${JSON.stringify(t)}\n`).join('');
+    if (desc && desc.trim()) fm += 'description: ' + JSON.stringify(desc.trim()) + '\n';
+    if (others.length) fm += others.join('\n') + '\n';
     fm += '---\n\n';
     el.md.value = fm + body.replace(/^\n+/, '');
     touch();
@@ -519,6 +542,7 @@ layout: false
       const fm = parseFrontmatter(original);
       el.fmTitle.value = fm.title;
       el.fmTags.value = fm.tags;
+      el.fmDesc.value = fm.description || '';
       el.save.disabled = false; el.remove.disabled = false;
       el.summary.value = '';
       touch(); drawTree(); loadHistory();
@@ -778,7 +802,7 @@ layout: false
     if (name === 'history') loadHistory();
     if (name === 'settings' && current) {
       const fm = parseFrontmatter(el.md.value);
-      el.fmTitle.value = fm.title; el.fmTags.value = fm.tags;
+      el.fmTitle.value = fm.title; el.fmTags.value = fm.tags; el.fmDesc.value = fm.description || '';
     }
   }
 
@@ -836,8 +860,9 @@ layout: false
   $('tbOk').onclick = () => { makeTable(); $('dlgTable').close(); };
   $('imgCancel').onclick = () => $('dlgImage').close();
   $('imgFile').onchange = (e) => { if (e.target.files[0]) uploadImage(e.target.files[0]); e.target.value = ''; };
-  $('fmTitle').oninput = () => { if (current) applyFrontmatter(el.fmTitle.value, el.fmTags.value); };
-  $('fmTags').oninput = () => { if (current) applyFrontmatter(el.fmTitle.value, el.fmTags.value); };
+  $('fmTitle').oninput = () => { if (current) applyFrontmatter(el.fmTitle.value, el.fmTags.value, el.fmDesc.value); };
+  $('fmTags').oninput = () => { if (current) applyFrontmatter(el.fmTitle.value, el.fmTags.value, el.fmDesc.value); };
+  $('fmDesc').oninput = () => { if (current) applyFrontmatter(el.fmTitle.value, el.fmTags.value, el.fmDesc.value); };
 
   // ---------- 启动 ----------
   el.remember.checked = remembered;

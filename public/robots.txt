@@ -3,3 +3,6 @@ Allow: /
 
 # 编辑器是给自己用的，不需要被索引
 Disallow: /admin/
+
+# 站点地图：给爬虫指路，加快收录
+Sitemap: https://dannyparticle.github.io/sitemap-index.xml

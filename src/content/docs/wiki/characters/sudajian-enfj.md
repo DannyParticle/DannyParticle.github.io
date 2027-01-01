@@ -6,6 +6,7 @@ tags:
   - "F人"
   - "J人"
   - "绿人组"
+description: "苏达简（ENFJ），王维诗里的MBTI 角色档案。富有魅力鼓舞人心的领导者，有使听众着迷的能力；原名：主人公；花名：大宝剑、大剑、宝剑、苏大剑。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023608.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>富有魅力鼓舞人心的领导者，有使听众着迷的能力。</td></tr><tr><th>配音</th><td>男：恶霸；女：柳知萧</td></tr><tr><th>原名</th><td>主人公</td></tr><tr><th>花名</th><td>大宝剑、大剑、宝剑、苏大剑</td></tr></table>
 

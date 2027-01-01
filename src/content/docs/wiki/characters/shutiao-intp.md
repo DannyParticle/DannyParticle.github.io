@@ -6,6 +6,7 @@ tags:
   - "T人"
   - "P人"
   - "紫人组"
+description: "舒迢（INTP），王维诗里的MBTI 角色档案。具有创造力的发明家，对知识有着止不住的渴望；原名：逻辑学家；花名：Airpod姐、瓶子、薯条、药水。"
 ---
 <table class="wiki-infobox"><colgroup><col class="wiki-col-label"><col class="wiki-col-value"></colgroup><tr><td class="wiki-infobox-figure" colspan="2"><img src="/wiki-images/QQ20250728-023708.webp" alt="新版人物立绘" loading="lazy"></td></tr><tr><th>简介</th><td>具有创造力的发明家，对知识有着止不住的渴望。</td></tr><tr><th>配音</th><td>男：黑狗；女：冥河</td></tr><tr><th>原名</th><td>逻辑学家</td></tr><tr><th>花名</th><td>Airpod姐、瓶子、薯条、药水</td></tr></table>
 

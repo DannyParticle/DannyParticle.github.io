@@ -11,6 +11,7 @@ for (const p of posts) {
 }
 
 const columns = [
+  { icon: '🐺', name: '狼与香辛料', href: 'https://dannyparticle.github.io/spice-and-wolf/', desc: '《狼与香辛料》《狼与羊皮纸》在线阅读与 EPUB 下载', n: 0, external: true },
   { icon: '📚', name: '资料站', href: '/wiki/', desc: '频道百科：角色档案、作品设定、荣格八维', n: wikiCount },
   { icon: '📺', name: '频道动态', href: '/blog/category/频道动态/', desc: '更新记录、视频笔记与幕后', n: counts['频道动态'] ?? 0 },
   { icon: '✍️', name: '随笔', href: '/blog/category/随笔/', desc: '想到哪写到哪', n: counts['随笔'] ?? 0 },
@@ -21,7 +22,7 @@ const columns = [
   <div class="home-section__head"><h2>栏目</h2></div>
   <div class="cols">
     {columns.map((c) => (
-      <a class="col" href={c.href}>
+      <a class="col" href={c.href} target={c.external ? "_blank" : undefined} rel={c.external ? "noopener" : undefined}>
         {c.n > 0 && <span class="col__n">{c.n}</span>}
         <div class="col__icon">{c.icon}</div>
         <h3>{c.name}</h3>
